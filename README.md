@@ -172,4 +172,4 @@ Every Lean name below has a `#print axioms` certificate in the build.
 
 ## Citing and license
 
-Apache-2.0 (see `LICENSE`). Citation metadata is in `CITATION.cff`; cite tag `v1.2.0`.
+Apache-2.0 (see `LICENSE`; the copyright notice is in `NOTICE`). Citation metadata is in `CITATION.cff`; cite tag `v1.2.0`.
