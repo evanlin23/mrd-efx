@@ -7,6 +7,10 @@ Goods* (Evan Lin and Gerald Osterhaus, 2026). Every theorem of the paper is prov
 (no Mathlib), including the executable algorithms; the section "Not formalized" below lists what
 is deliberately outside the development.
 
+**Follow-up:** the case of at most three relevant goods per agent is solved, with its own paper and Lean 4
+formalization, in [evanlin23/efx0-three-goods-proof](https://github.com/evanlin23/efx0-three-goods-proof); the
+four-goods case is in progress in [evanlin23/efx0-three-goods](https://github.com/evanlin23/efx0-three-goods).
+
 Toolchain: **leanprover/lean4:v4.34.0**, pinned in `lean-toolchain`; `elan` installs it on first
 use. The release corresponding to the paper is tag `v1.2.0` (see `CHANGELOG.md`).
 
